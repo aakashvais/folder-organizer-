@@ -1,0 +1,44 @@
+{
+  "manifest_version": "0.4",
+  "name": "folder-organizer",
+  "display_name": "Folder Organizer",
+  "version": "1.0.0",
+  "description": "Organize files by type and/or date into a folder hierarchy. Scan, organize, backup, and restore.",
+  "author": {
+    "name": "Folder Organizer"
+  },
+  "server": {
+    "type": "uv",
+    "entry_point": "mcp_server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "${__dirname}/mcp_server.py"]
+    }
+  },
+  "tools": [
+    {
+      "name": "scan_folder",
+      "description": "Preview how files would be organized without moving anything"
+    },
+    {
+      "name": "organize_folder",
+      "description": "Organize files by moving them into categorized subfolders"
+    },
+    {
+      "name": "list_backups",
+      "description": "List available backups that can be restored"
+    },
+    {
+      "name": "restore_backup",
+      "description": "Restore files to their original locations from a backup"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32"],
+    "runtimes": {
+      "python": ">=3.10"
+    }
+  },
+  "keywords": ["files", "organizer", "folders", "cleanup"],
+  "license": "MIT"
+}

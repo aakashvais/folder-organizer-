@@ -1,0 +1,8 @@
+[project]
+name = "folder-organizer"
+version = "1.0.0"
+description = "MCP server for organizing files by type and date"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
